@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Palarnia Północ — coffee roastery at Nowy Świat 41, Warsaw</title>
+  <meta name="description" content="Palarnia Północ is a small coffee roastery and shop at Nowy Świat 41 in Warsaw. We roast on Mondays and Thursdays in 12 kg batches and pour what we roast.">
+  <meta name="theme-color" content="#DFE8CF">
+  <meta property="og:title" content="Palarnia Północ — coffee roastery, Warsaw">
+  <meta property="og:description" content="Roasting on Mondays and Thursdays in 12 kg batches at Nowy Świat 41, Warsaw. Come in for a coffee or a bag of beans.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" lang="pl" translate="no"><span class="brand-dot" aria-hidden="true"></span>Palarnia Północ</a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#roast">Roast</a>
+        <a href="#coffees">Coffees</a>
+        <a href="#brewing">Brewing</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="topbar-phone" href="tel:+48224682107">22 468 21 07</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-street">Nowy Świat 41, Warsaw — a small roastery and shop</p>
+          <h1 id="hero-title">Roasted here,<br>on this street.</h1>
+          <p class="hero-lead">Palarnia Północ roasts coffee in the back room and pours it at the bar in front. We roast on Mondays and Thursdays in 12&nbsp;kg batches, then cup whatever came out of the drum. Come in for an espresso, a pour-over, or a bag of beans for home.</p>
+          <p class="hero-actions">
+            <a class="btn btn-cream" href="#coffees">See the coffees</a>
+            <a class="btn btn-outline" href="#visit">Find the shop</a>
+          </p>
+        </div>
+
+        <div class="hero-plate">
+          <p class="plate-num">12&nbsp;kg</p>
+          <p class="plate-line">in every batch, roasted on Mondays and Thursdays</p>
+          <p class="bean-dots" aria-hidden="true">
+            <span class="bean-dot dot-light"></span>
+            <span class="bean-dot dot-medium"></span>
+            <span class="bean-dot dot-dark"></span>
+          </p>
+          <dl class="hero-facts">
+            <div>
+              <dt>Roasting</dt>
+              <dd>Mondays and Thursdays<br>12&nbsp;kg batches, from the back room</dd>
+            </div>
+            <div>
+              <dt>Open</dt>
+              <dd>Mon–Fri, 8:00–19:00<br>Sat 9:00–18:00, Sun closed</dd>
+            </div>
+            <div>
+              <dt>At the door</dt>
+              <dd>Nowy Świat 41, Warsaw<br>Entrance from the courtyard</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <div class="awning" aria-hidden="true"></div>
+
+    <section class="section" id="roast" aria-labelledby="roast-title">
+      <div class="wrap roast-layout">
+        <div class="roast-copy">
+          <h2 id="roast-title">The roast changes the colour, the smell, and the taste.</h2>
+          <p>Beans roll out of the drum pale green. As the heat builds they turn cinnamon, then brown, then almost black. A light roast stays bright, with flowers and citrus up front. A darker roast turns sweet and heavy, more like cocoa and molasses. Neither is better — they are different coffees.</p>
+          <p>We roast in 12&nbsp;kg batches on Mondays and Thursdays and finish each batch by colour and smell, not by the clock. Every bag is dated by its roast day, so you can see how long the beans have rested.</p>
+          <p class="dial-hint">Drag the lever on the board — or focus it and use the arrow keys. The colours on this page follow the roast.</p>
+        </div>
+
+        <div class="dial-board">
+          <div class="drum" aria-hidden="true">
+            <span class="drum-ring"></span>
+            <span class="drum-bolt"></span>
+          </div>
+          <p class="dial-readout">
+            <span class="dial-name" id="roast-name">Light</span>
+            <span class="dial-val" id="roast-val">18 / 100</span>
+          </p>
+          <p class="dial-desc" id="roast-desc" aria-live="polite">Flowers, citrus and white tea. Bright acidity first, sweetness right behind it.</p>
+
+          <div class="lever" id="roast-dial" role="slider" tabindex="0" aria-label="Coffee roast level" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="18" aria-valuetext="Light roast, 18 out of 100">
+            <span class="lever-track" aria-hidden="true"></span>
+            <span class="lever-fill" id="dial-fill" aria-hidden="true"></span>
+            <span class="lever-ticks" id="dial-ticks" aria-hidden="true"></span>
+            <span class="lever-handle" id="dial-handle" aria-hidden="true"></span>
+          </div>
+          <p class="lever-labels" aria-hidden="true"><span>Light</span><span>Medium</span><span>Dark</span></p>
+          <p class="dial-note">Pale green beans at one end, dark-roasted at the other. The whole page warms up as you drag.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coffees" id="coffees" aria-labelledby="coffees-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="coffees-title">3 coffees, roasted in this room.</h2>
+          <p class="section-aside">On the shelf right now, in 250&nbsp;g bags. Prices shown are examples — ask in the shop or by email for today’s. We grind for your brewing method on the spot.</p>
+        </div>
+
+        <ol class="coffee-list">
+          <li class="coffee">
+            <div class="coffee-top">
+              <h3>Etiopia Guji</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <p class="price">52 zł</p>
+            </div>
+            <p class="origin">Uraga, Oromia, heirloom, washed, 1950–2100 m</p>
+            <p class="notes">Bergamot, peach and white tea. Best in the morning, on its own.</p>
+            <p class="coffee-tags">
+              <span class="bean-dot dot-light" aria-hidden="true"></span><span>Light roast</span>
+              <span>250&nbsp;g</span>
+              <span class="tag-example">Example price</span>
+            </p>
+          </li>
+          <li class="coffee">
+            <div class="coffee-top">
+              <h3>Kolumbia Huila</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <p class="price">48 zł</p>
+            </div>
+            <p class="origin">Finca El Roble, Caturra and Castillo, 48 h fermentation, 1750 m</p>
+            <p class="notes">Caramel, red apple and milk chocolate. Good as a pour-over or an espresso.</p>
+            <p class="coffee-tags">
+              <span class="bean-dot dot-medium" aria-hidden="true"></span><span>Medium roast</span>
+              <span>250&nbsp;g</span>
+              <span class="tag-example">Example price</span>
+            </p>
+          </li>
+          <li class="coffee">
+            <div class="coffee-top">
+              <h3>Brazylia Cerrado</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <p class="price">44 zł</p>
+            </div>
+            <p class="origin">Fazenda Serra Negra, Yellow Bourbon, natural, 1100 m</p>
+            <p class="notes">Hazelnut, cocoa and molasses. For milk, for the moka pot, for a long afternoon.</p>
+            <p class="coffee-tags">
+              <span class="bean-dot dot-dark" aria-hidden="true"></span><span>Dark roast</span>
+              <span>250&nbsp;g</span>
+              <span class="tag-example">Example price</span>
+            </p>
+          </li>
+        </ol>
+
+        <p class="section-foot">Buy a bag in the shop on Nowy Świat, or <a href="mailto:kawa@palarniapolnoc.pl?subject=Bean%20order">order beans by email</a> and we will ship them on the next roast day, Monday or Thursday. Neighbourhood cafés buy from us too — wholesale has its own price list, same email.</p>
+      </div>
+    </section>
+
+    <section class="section" id="brewing" aria-labelledby="brewing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="brewing-title">Ratios we actually use on the bar.</h2>
+          <p class="section-aside">Everything here is weighed. Boil the water, let it settle a moment, and grind the coffee right before you brew.</p>
+        </div>
+
+        <table class="brew-table">
+          <caption class="sr-only">Palarnia Północ brewing guide: grind, coffee, water, temperature and time for five methods</caption>
+          <thead>
+            <tr>
+              <th scope="col">Method</th>
+              <th scope="col">Grind</th>
+              <th scope="col">Coffee</th>
+              <th scope="col">Water</th>
+              <th scope="col">Temperature</th>
+              <th scope="col">Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">V60 pour-over</th>
+              <td data-label="Grind">Fine, like sugar</td>
+              <td data-label="Coffee">15 g</td>
+              <td data-label="Water">250 ml</td>
+              <td data-label="Temperature">94°C</td>
+              <td data-label="Time">2:30–3:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Aeropress</th>
+              <td data-label="Grind">Finer than for pour-over</td>
+              <td data-label="Coffee">14 g</td>
+              <td data-label="Water">220 ml</td>
+              <td data-label="Temperature">85°C</td>
+              <td data-label="Time">1:30, then 30 s</td>
+            </tr>
+            <tr>
+              <th scope="row">French press</th>
+              <td data-label="Grind">Coarse, like crushed pepper</td>
+              <td data-label="Coffee">30 g</td>
+              <td data-label="Water">500 ml</td>
+              <td data-label="Temperature">95°C</td>
+              <td data-label="Time">4:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Moka pot</th>
+              <td data-label="Grind">Fine, but not powder</td>
+              <td data-label="Coffee">16 g</td>
+              <td data-label="Water">160 ml in the base</td>
+              <td data-label="Temperature">Just off the boil</td>
+              <td data-label="Time">2:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Espresso</th>
+              <td data-label="Grind">Very fine, like flour</td>
+              <td data-label="Coffee">18 g</td>
+              <td data-label="Water">36 g in the cup</td>
+              <td data-label="Temperature">93°C</td>
+              <td data-label="Time">27–30 s</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="brew-note">No grinder at home? Tell us how you brew when you order and we will grind for that method. For pour-over we like water around 80 ppm — a plain filter jug is usually enough to get there.</p>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <div class="section-head visit-head">
+          <h2 id="visit-title">Come in for coffee. Leave with beans.</h2>
+          <p class="section-aside on-dark">The roaster, the shop shelf and the bar share one room. Sit by the window with an espresso, or ask for a taste of whatever just came out of the drum.</p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-block">
+            <h3>Address</h3>
+            <p class="visit-big">Nowy Świat 41<br>Warsaw</p>
+            <p>Entrance from the courtyard, first gate past the record shop. Świętokrzyska metro is 6 minutes on foot.</p>
+            <p><a class="btn btn-cream" href="https://www.google.com/maps/search/?api=1&amp;query=Nowy+%C5%9Awiat+41+Warszawa" target="_blank" rel="noopener">Get directions <span class="sr-only">(opens in new tab)</span></a></p>
+          </div>
+
+          <div class="visit-block">
+            <h3>Hours</h3>
+            <dl class="hours">
+              <div><dt>Monday to Friday</dt><dd>8:00–19:00</dd></div>
+              <div><dt>Saturday</dt><dd>9:00–18:00</dd></div>
+              <div><dt>Sunday</dt><dd>Closed</dd></div>
+            </dl>
+            <p>On Mondays and Thursdays the drum runs after 14:00, so the room gets warm and loud for a while.</p>
+          </div>
+
+          <div class="visit-block">
+            <h3>Contact</h3>
+            <p class="visit-big"><a href="mailto:kawa@palarniapolnoc.pl">kawa@palarniapolnoc.pl</a><br><a href="tel:+48224682107">22 468 21 07</a></p>
+            <p>Wholesale and café accounts: same email, or call and ask for extension 2. We usually answer the same day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">Palarnia Północ</p>
+      <div class="footer-lines">
+        <p>Nowy Świat 41, Warsaw<br>
+          <a href="mailto:kawa@palarniapolnoc.pl">kawa@palarniapolnoc.pl</a> · <a href="tel:+48224682107">22 468 21 07</a></p>
+        <p class="footer-small">Coffee prices on this page are examples. We roast on Mondays and Thursdays, 12&nbsp;kg at a time.</p>
+        <p class="footer-small">© 2026 Palarnia Północ.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
